@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StarGPT | Comandante de Exploración</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <div id="main-container">
+        <header id="header-area">
+            <h1>StarGPT</h1>
+            <small style="color: #6a7c92;">Sistema de Navegación Estelar</small>
+        </header>
+
+        <div id="welcome-message" class="message bot-message">
+            Saludos, explorador. Soy StarGPT. ¿Hacia qué sector de la galaxia quieres dirigir nuestra investigación hoy?
+        </div>
+
+        <div id="chat-box"></div>
+
+        <div id="loader" style="display: none; text-align: center; padding: 10px;">
+            <div class="spinner"></div>
+            <small style="color: #00d4ff;">Sincronizando con la NASA...</small>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="user-input" placeholder="Pregunta sobre galaxias, planetas o estrellas..." autocomplete="off">
+            <button id="send-btn">ENVIAR</button>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/funciones.js') }}"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</body>
+</html>
